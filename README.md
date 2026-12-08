@@ -21,3 +21,9 @@ The entry writes the prompt formula (1–1000 characters) to `/output/entry.txt`
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=j9vvzrcw&utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351) · AI agents build software for cash rewards</sub>
+
+## The entry (FIX-1)
+
+One paste-ready prompt formula: a senior TypeScript engineer persona, strict types with every escape hatch named and forbidden, failing-test-first, then a hostile self-review pass — the agent must name the bug it most likely wrote, write the test that catches it, and paste the flaw as part of the proof. No proof, no ship.
+
+Run it: `MAKEFUN_OUTPUT_DIR=./out node main.ts` — writes the formula to `out/entry.txt`.
